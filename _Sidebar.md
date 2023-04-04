@@ -1,1 +1,1 @@
-HI!
+Don't even bother. Get the actual docs page [here](https://webworksstudios-20.mintlify.app).
